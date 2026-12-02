@@ -4,7 +4,7 @@ Welcome to my professional repository featuring production-ready AI agents, n8n 
 
 ---
 
-## 🚀 Featured Enterprise-Grade Workflows
+## 🚀 Featured Enterprise-Grade Workflows using n8n
 ### 1. 🛒 AI Customer Support Agent — E-Commerce (Voice, Chat & Automated Follow-Ups)
    
    - **Description:** A 24/7 AI customer support system built for Shopify stores, powered by two AI assistants — one for website chat, one for phone calls. Handles order status lookups, refund requests, abandoned cart recovery via automated reminder emails, and smart product recommendations based on purchase history. Every interaction is logged automatically for full visibility, with zero manual work required.
