@@ -10,13 +10,14 @@ Welcome to my professional repository featuring production-ready AI agents, n8n 
    - **Description:** A 24/7 AI customer support system built for Shopify stores, powered by two AI assistants — one for website chat, one for phone calls. Handles order status lookups, refund requests, abandoned cart recovery via automated reminder emails, and smart product recommendations based on purchase history. Every interaction is logged automatically for full visibility, with zero manual work required.
    - **Key Integrations:** ElevenLabs (Voice/Chat AI), Vapi (Voice AI), Shopify API, Airtable API.
    - **File:** `24_7 AI Support Agent for E-Commerce — Voice, Chat & Automated Follow-Ups.json`
-### 2. 📞 AI Voice Agent — Lead Qualification & Follow-up System
+     
+### 2. 📞 AI Voice Agent — Lead Qualification & Follow-up System using n8n
 
 - **Description:** An end-to-end AI voice receptionist that answers inbound calls, has a natural conversation to qualify leads (name, service interest, budget, preferred contact time), then automatically scores lead priority, logs the record to a CRM, and triggers multi-channel follow-up — SMS, WhatsApp, and email — all within seconds of the call ending. Includes built-in error handling for missing/unclear responses and business-hours awareness.
 - **Key Integrations:** Vapi (Voice AI), Deepgram (Speech-to-Text), Google Gemini (LLM), Airtable API, Twilio (SMS/WhatsApp), Gmail API.
 - **File:** `AI Voice Lead Qualifier & Follow-up Automation.json`
 
-### 3. 🧾 AI-Powered Invoice Processing Pipeline
+### 3. 🧾 AI-Powered Invoice Processing Pipeline using n8n
 
 - **Description:** An automated invoice intake system that fetches email attachments, extracts and validates required invoice fields using AI, checks for duplicate entries, and logs verified invoices into Google Sheets and Notion — with automatic email alerts for missing fields or errors.
 - **Key Integrations:** Gmail API, Gemini API, Google Sheets, Notion API.
